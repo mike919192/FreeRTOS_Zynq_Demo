@@ -1,9 +1,15 @@
 
-The demo is tested using Xilinx Vitis 2026.1
+The demo is tested using Xilinx Vivado/Vitis 2026.1 and Avnet Microzed 7020
 
 The zynq port submodule is expected at rtos_test/src/external/freertos_ports
 
-From the project directory, run:
+To generate XSA file and Vivado project, run:
+
+C:\AMDDesignTools\2026.1\Vivado\bin\vivado.bat -mode batch -source rtos_test_vivado_build.tcl
+
+The script uses board definitions from the local board store.  If you do not have cached locally you can uncomment the refresh and install commands.  The XSA file will be located in the vivado folder.
+
+To generate the ELF file and Vitis project, run:
 
 C:\AMDDesignTools\2026.1\Vitis\bin\vitis.bat -s rtos_test_vitis_build.py
 
