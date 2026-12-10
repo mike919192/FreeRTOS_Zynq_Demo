@@ -29,7 +29,7 @@ client.update_workspace(".")
 #[Out]# True
 client.set_workspace(".")
 #[Out]# True
-platform_obj=client.create_platform_component(name="platform", hw_design="System_wrapper.xsa", cpu="ps7_cortexa9_0", os = "standalone")
+platform_obj=client.create_platform_component(name="platform", hw_design="vivado/System_wrapper.xsa", cpu="ps7_cortexa9_0", os = "standalone")
 domain0_obj = platform_obj.get_domain("standalone_ps7_cortexa9_0")
 domain0_obj.set_lib(lib_name = 'xilrsa')
 #[Out]# True
